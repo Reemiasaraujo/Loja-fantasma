@@ -1,0 +1,56 @@
+* {
+    box-sizing: border-box;
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.795);
+    padding: 20px 15px;
+    overflow-x: hidden;
+    max-width: 100vw;
+}
+
+.Footercontent{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+}
+
+.Footercontent h3 {
+    margin-bottom: 10px;
+}
+
+.Footercontent p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+@media (max-width: 600px){
+    footer{
+        padding: 15px 10px;
+        font-size: 0.8rem;
+        width: 100%;
+    }
+    
+    .Footercontent{
+        font-size: 0.8rem;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    .Footercontent h3 {
+        font-size: 1rem;
+    }
+    
+    .Footercontent p {
+        font-size: 0.75rem;
+    }
+}

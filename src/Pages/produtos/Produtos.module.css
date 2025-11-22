@@ -1,0 +1,150 @@
+.produtosContainer {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tituloSecao {
+    text-align: center;
+    color: rgb(0, 255, 76);
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    text-shadow: 0 0 10px rgba(0, 255, 76, 0.5);
+}
+
+.listaProdutos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(300px, 1fr));
+    gap: 30px;
+    justify-items: center;
+}
+
+.cardProduto {
+    background: rgba(0, 0, 0, 0.8);
+    border: 2px solid rgb(0, 255, 76);
+    border-radius: 15px;
+    padding: 20px;
+    width: 100%;
+    max-width: 350px;
+    box-shadow: 0 0 15px rgba(0, 255, 76, 0.247);
+}
+
+.cardProduto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(0, 255, 76, 0.5);
+}
+
+.imagemContainer {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.imagemProduto {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.tagDesconto {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #ff4444;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.infoProduto {
+    color: white;
+}
+
+.nomeProduto {
+    font-size: 1.3rem;
+    color: rgb(0, 255, 76);
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.descricaoProduto {
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    line-height: 1.4;
+    color: #ccc;
+}
+
+.precoContainer {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.precoOriginal {
+    text-decoration: line-through;
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.precoDesconto {
+    color: rgb(0, 255, 76);
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.precoNormal {
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.botaoComprar {
+    width: 100%;
+    background: rgb(0, 255, 76);
+    color: black;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+.botaoComprar:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+.carregando {
+    text-align: center;
+    color: rgb(0, 255, 76);
+    font-size: 1.5rem;
+    padding: 50px;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .produtosContainer {
+        padding: 20px 10px;
+    }
+    
+    .tituloSecao {
+        font-size: 2rem;
+    }
+    
+    .listaProdutos {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .cardProduto {
+        max-width: 100%;
+    }
+}
